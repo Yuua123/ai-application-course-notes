@@ -6,6 +6,10 @@
 
 > 当前状态：内容建设中（0 篇正式笔记）
 
+## 在线浏览
+
+学习网站：[https://yuua123.github.io/ai-application-course-notes/](https://yuua123.github.io/ai-application-course-notes/)
+
 ## 内容入口
 
 - [学习路线](docs/roadmap.md)
@@ -76,15 +80,11 @@ mkdocs build --strict
 论文笔记：2026-12-07-paper-short-name.md
 ```
 
-## 发布到 GitHub Pages
+## GitHub Pages
 
-推送仓库前，需要完成以下设置：
+GitHub Pages 已启用，发布来源为 **GitHub Actions**。每次推送到 `main` 分支后，工作流会自动执行严格构建并更新在线网站。
 
-1. 在 `mkdocs.yml` 中填写 `repo_url` 和 `edit_uri`。
-2. 在 GitHub 仓库的 **Settings → Pages** 中，将发布来源设置为 **GitHub Actions**。
-3. 将代码推送到 `main` 分支。
-
-每次推送后，`.github/workflows/pages.yml` 会执行严格构建并将网站发布到 GitHub Pages。
+部署配置位于 `.github/workflows/pages.yml`。如果仓库迁移或改名，需要同步更新 `mkdocs.yml` 中的 `site_url`、`repo_url` 和 `edit_uri`。
 
 ## 资料来源与版权
 
@@ -92,4 +92,3 @@ mkdocs build --strict
 - 不要提交未经授权转载的完整课程资料、视频、图片或付费内容。
 - 不提交 API Key、密码、个人隐私数据或真实服务器地址。
 - 仓库许可证尚未确定。在明确许可证之前，不应默认允许他人复制或再分发本仓库内容。
-
