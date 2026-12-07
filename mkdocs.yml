@@ -39,6 +39,10 @@ theme:
         name: 切换到浅色模式
   icon:
     repo: fontawesome/brands/github
+  copyright: >
+    原创内容采用
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+    许可
 
 nav:
   - 首页: index.md
