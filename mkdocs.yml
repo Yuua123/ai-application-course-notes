@@ -8,6 +8,10 @@ use_directory_urls: true
 repo_url: https://github.com/Yuua123/ai-application-course-notes
 repo_name: Yuua123/ai-application-course-notes
 edit_uri: edit/main/docs/
+copyright: >
+  原创内容采用
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+  许可
 
 theme:
   name: material
@@ -39,10 +43,6 @@ theme:
         name: 切换到浅色模式
   icon:
     repo: fontawesome/brands/github
-  copyright: >
-    原创内容采用
-    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
-    许可
 
 nav:
   - 首页: index.md
