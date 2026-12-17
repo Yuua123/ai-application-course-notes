@@ -6,10 +6,10 @@
 
 | 模块 | 主题 | 状态 | 学习目标 | 实践产出 |
 | --- | --- | --- | --- | --- |
-| 01 | TODO | 未开始 | TODO | TODO |
-| 02 | TODO | 未开始 | TODO | TODO |
-| 03 | TODO | 未开始 | TODO | TODO |
-| 04 | TODO | 未开始 | TODO | TODO |
+| 01 | [初识人工智能](notes/01-lecture-intro-to-ai.md) | 待复习 | 建立 AI 的基本概念与能力边界认知 | 概念整理 + AI 能力与边界清单 |
+| 02 | [利用 Codex 接入 DeepSeek](notes/02-lecture-codex-deepseek.md) | 待复习 | 完成模型接入并掌握任务单写法 | 一份可执行任务单 + 可运行 demo 页面 |
+| 03 | [学习 GitHub](notes/03-lecture-github-basics.md) | 待复习 | 掌握提交、分支、PR 与 Pages 自动发布 | 一次 PR 合并 + 线上页面更新 |
+| 04 | [创建个人 Skill](notes/04-lecture-build-skill.md) | 待复习 | 把重复流程固化为可复用 Skill | 一个可用 Skill + 对照自测记录 |
 | 05 | TODO | 未开始 | TODO | TODO |
 | 06 | TODO | 未开始 | TODO | TODO |
 
