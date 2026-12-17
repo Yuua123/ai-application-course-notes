@@ -47,7 +47,12 @@ theme:
 nav:
   - 首页: index.md
   - 学习路线: roadmap.md
-  - 课程笔记: notes/index.md
+  - 课程笔记:
+      - notes/index.md
+      - 第 01 课：初识人工智能: notes/01-lecture-intro-to-ai.md
+      - 第 02 课：利用 Codex 接入 DeepSeek: notes/02-lecture-codex-deepseek.md
+      - 第 03 课：学习 GitHub: notes/03-lecture-github-basics.md
+      - 第 04 课：创建个人 Skill: notes/04-lecture-build-skill.md
   - 代码实验: labs/index.md
   - 项目记录: projects/index.md
   - 参考资料: resources/index.md
